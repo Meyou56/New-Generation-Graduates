@@ -1,0 +1,9 @@
+.card-Student{
+  margin-top: 4px;
+  border-radius: 6px;
+  padding: 10px;
+  width: 300px;
+  color: #000000;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid #000000;
+}
